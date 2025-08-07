@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "dio_pressure_plates",
+	"version": "${version}",
+	"name": "Dio's Pressure Plates",
+	"description": "Add new pressure plates.",
+	"authors": [
+		"AlasDiablo"
+	],
+	"contact": {
+		"homepage": "https://github.com/AlasDiablo/Pressure-Plates-Fabric",
+		"sources": "https://github.com/AlasDiablo/Pressure-Plates-Fabric"
+	},
+	"license": "All Rights Reserved",
+	"icon": "assets/dio_pressure_plates/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"fr.alasdiablo.mods.pressure.plates.PressurePlates"
+		],
+		"fabric-datagen": [
+			"fr.alasdiablo.mods.pressure.plates.PressurePlatesDataGenerator"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*",
+		"dio_lib": ">=10.0.0"
+	}
+}

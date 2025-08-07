@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "dio_pressure_plates:silent_dark_oak_pressure_plate"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:dark_oak_pressure_plate"
+  }
+}

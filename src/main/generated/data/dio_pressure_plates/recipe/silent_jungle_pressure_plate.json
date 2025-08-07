@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "minecraft:jungle_pressure_plate",
+    "W": "#minecraft:wool"
+  },
+  "pattern": [
+    "P",
+    "W"
+  ],
+  "result": {
+    "count": 1,
+    "id": "dio_pressure_plates:silent_jungle_pressure_plate"
+  }
+}
