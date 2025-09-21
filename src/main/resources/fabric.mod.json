@@ -14,6 +14,7 @@
 	"license": "All Rights Reserved",
 	"icon": "assets/dio_pressure_plates/icon.png",
 	"environment": "*",
+	"accessWidener": "dio_pressure_plates.accesswidener",
 	"entrypoints": {
 		"main": [
 			"fr.alasdiablo.mods.pressure.plates.PressurePlates"

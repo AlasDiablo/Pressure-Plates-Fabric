@@ -3,8 +3,8 @@ package fr.alasdiablo.mods.pressure.plates.block;
 import net.minecraft.block.Block;
 import net.minecraft.block.MapColor;
 import net.minecraft.block.piston.PistonBehavior;
-import net.minecraft.entity.Leashable;
 import net.minecraft.entity.LivingEntity;
+import net.minecraft.entity.passive.PassiveEntity;
 import net.minecraft.predicate.entity.EntityPredicates;
 import net.minecraft.registry.RegistryKey;
 import net.minecraft.sound.BlockSoundGroup;
@@ -35,7 +35,7 @@ public class DirtPressurePlateBlock extends MuteablePressurePlateBlock {
                 BOX.offset(pos),
                 EntityPredicates.EXCEPT_SPECTATOR
                         .and(entity -> !entity.canAvoidTraps())
-                        .and(entity -> entity instanceof Leashable)
+                        .and(entity -> entity instanceof PassiveEntity)
         ).isEmpty() ? 0 : 15;
     }
 }
